@@ -1,0 +1,68 @@
+<header>
+
+    <!-- logo -->
+    <a routerLink="/" class="logo-link">
+
+        <img
+            src="/assets/logo-kronk.png"
+            alt="Logo Kronk"
+            class="logo-img">
+
+    </a>
+
+    <!-- navegação -->
+    <div class="nav-links">
+
+        <a routerLink="/">
+            HOME
+        </a>
+
+        <a routerLink="/login">
+            LOGIN
+        </a>
+
+    </div>
+
+</header>
+
+<main class="Produtos">
+
+    <div class="card" *ngFor="let produto of produtos">
+
+        <img [src]="produto.imagem">
+
+        <h2>{{ produto.nome }}</h2>
+
+        <p>R$ {{ produto.preco }}</p>
+
+        <button (click)="adicionarCarrinho(produto)">
+            Comprar
+        </button>
+
+    </div>
+
+</main>
+
+<!-- carrinho -->
+
+<div class="carrinho-box">
+
+    <h2>Carrinho</h2>
+
+    <div *ngFor="let item of carrinho; let i = index">
+
+        <p>
+            {{ item.nome }} - R$ {{ item.preco }}
+        </p>
+
+        <button (click)="removerCarrinho(i)">
+            Remover
+        </button>
+
+    </div>
+
+    <h3>
+        Total: R$ {{ totalCarrinho() }}
+    </h3>
+
+</div>

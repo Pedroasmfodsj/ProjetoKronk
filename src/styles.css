@@ -1,0 +1,11 @@
+body {
+    margin: 0;
+    font-family: Arial;
+
+    background-image: url('/assets/fundo-kronk.png');
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}

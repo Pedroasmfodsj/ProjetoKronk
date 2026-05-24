@@ -1,0 +1,77 @@
+{
+  "produtos": [
+    {
+      "id": "1",
+      "nome": "Nike Shox Tl 12 Molas",
+      "preco": 849.99,
+      "imagem": "https://th.bing.com/th/id/R.03bae7e37d19490a438eb58b68f753c4?rik=fl6PVRv1mAfQ%2fQ&pid=ImgRaw&r=0"
+    },
+    {
+      "id": "2",
+      "nome": "PUMA Bmw Motorsport Ca Pro masculino",
+      "preco": 700,
+      "imagem": "https://m.media-amazon.com/images/I/71aUQKtsbkL._AC_SY575_.jpg"
+    },
+    {
+      "id": "3",
+      "nome": "Mizuno Wave Prophecy 15 SE",
+      "preco": 2499.99,
+      "imagem": "https://mizunobr.vtexassets.com/arquivos/ids/341416-800-800?v=639088536936500000&width=800&height=800&aspect=true"
+    },
+    {
+      "id": "4",
+      "nome": "Adidas Springblade",
+      "preco": 999.99,
+      "imagem": "https://m.media-amazon.com/images/I/71DQKuagQxL._AC_UY1000_.jpg"
+    },
+    {
+      "id": "5",
+      "nome": "Mizuno Prophecy 4",
+      "preco": 800,
+      "imagem": "https://i.pinimg.com/736x/29/77/50/29775018bb1b26c7d76efcc400490a85.jpg"
+    },
+    {
+      "id": "6",
+      "nome": "Puma Disc",
+      "preco": 999.99,
+      "imagem": "https://tse2.mm.bing.net/th/id/OIP.Qsk_l3RGBdkepvLMTnii7AAAAA?rs=1&pid=ImgDetMain&o=7&rm=3"
+    },
+    {
+      "id": "7",
+      "nome": "Jordan 1 Low",
+      "preco": 1099.99,
+      "imagem": "https://artwalk.vtexassets.com/arquivos/ids/546687/55355-8-007-1-AW-800x1000.jpg?v=638604546837330000"
+    },
+    {
+      "id": "8",
+      "nome": "Puma Suede",
+      "preco": 499.99,
+      "imagem": "https://balishoes.vtexassets.com/arquivos/ids/213961-800-auto?v=638924201183330000&width=800&height=auto&aspect=true"
+    },
+    {
+      "id": "9",
+      "nome": "Adidas 2000",
+      "preco": 799.99,
+      "imagem": "https://artwalk.vtexassets.com/arquivos/ids/284400/GV954-4-001-1.jpg?v=638010081327000000"
+    },
+    {
+      "id": "10",
+      "nome": "Asics Gel",
+      "preco": 854.99,
+      "imagem": "https://artwalk.vtexassets.com/arquivos/ids/581471/03A73-9-020-1-AW-800x1000.jpg?v=639065013455930000"
+    },
+    {
+      "id": "11",
+      "nome": "New Balance 2000",
+      "preco": 999.99,
+      "imagem": "https://acdn-us.mitiendanube.com/stores/005/038/562/products/img_9246-d5e9628c8c4dec71d417544861816448-640-0.webp"
+    },
+    {
+      "id": "12",
+      "nome": "Lacoste L0033",
+      "preco": 999.99,
+      "imagem": "https://images.tcdn.com.br/img/img_prod/1314002/tenis_l003_neo_lacoste_259_1_de9484e9fb5e1be060000c5cee12feaa.jpeg"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

@@ -1,0 +1,60 @@
+<header>
+
+    <a routerLink="/">
+        HOME
+    </a>
+
+    <h2>Painel Admin</h2>
+
+</header>
+
+<div class="formulario">
+
+    <h2>
+        {{ editando ? 'Editar Produto' : 'Cadastrar Produto' }}
+    </h2>
+
+    <input
+        type="text"
+        placeholder="Nome do produto"
+        [(ngModel)]="novoProduto.nome">
+
+    <input
+        type="number"
+        placeholder="Preço"
+        [(ngModel)]="novoProduto.preco">
+
+    <input
+        type="text"
+        placeholder="URL da imagem"
+        [(ngModel)]="novoProduto.imagem">
+
+    <button (click)="salvarProduto()">
+
+        {{ editando ? 'Atualizar' : 'Cadastrar' }}
+
+    </button>
+
+</div>
+
+<main class="Produtos">
+
+    <div class="card" *ngFor="let produto of produtos">
+
+        <img [src]="produto.imagem">
+
+        <h2>{{ produto.nome }}</h2>
+
+        <p>R$ {{ produto.preco }}</p>
+
+        <button (click)="editarProduto(produto)">
+            Editar
+        </button>
+
+        <button (click)="excluirProduto(produto.id!)">
+            Excluir
+        </button>
+
+    </div>
+
+</main>

@@ -1,0 +1,60 @@
+<main>
+
+    <section class="login-container">
+
+        <div class="login-box">
+
+            <h2>Login Admin</h2>
+
+            <form>
+
+                <!-- email -->
+
+                <div class="input-group">
+
+                    <input
+                        type="email"
+                        placeholder="Digite seu e-mail"
+                        [(ngModel)]="email"
+                        name="email">
+
+                </div>
+
+                <!-- senha -->
+
+                <div class="input-group">
+
+                    <input
+                        type="password"
+                        placeholder="Digite sua senha"
+                        [(ngModel)]="senha"
+                        name="senha">
+
+                </div>
+
+                <!-- botão -->
+
+                <button
+                    type="button"
+                    class="btn-entrar"
+                    (click)="login()">
+
+                    Entrar
+
+                </button>
+
+                <!-- erro -->
+
+                <p class="erro">
+
+                    {{ erro }}
+
+                </p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+</main>
